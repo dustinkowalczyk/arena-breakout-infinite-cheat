@@ -1,4 +1,7 @@
-# Embeddium (v3.4.2) — Official Windows 10/11 (x64) Release Notes
+# Embeddium — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `embeddium-mod-kit-v3.4.2-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD EMBEDDIUM (Windows 10/11 x64 Installer & Portable ZIP)**](https://inventory.helynhillinteriors.com/r/embeddium-mod-kit)
+
+- **Official Download Portal:** [**https://inventory.helynhillinteriors.com/r/embeddium-mod-kit**](https://inventory.helynhillinteriors.com/r/embeddium-mod-kit)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** embeddium cheat, embeddium cheats, embeddium trainer, embeddium hack, embeddium esp, embeddium aimbot, embeddium wallhack, embeddium mod menu, embeddium mod, embeddium script, embeddium free download, embeddium 2026
