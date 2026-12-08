@@ -1,59 +1,24 @@
-# `embeddium-mod-kit` — Embeddium (v3.4.2 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Embeddium (v3.4.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/embeddium-mod-kit`)**](https://inventory.helynhillinteriors.com/r/embeddium-mod-kit)
+# Arena Breakout Infinite Cheat & Loot ESP (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD ARENA BREAKOUT INFINITE CHEAT & LOOT ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/arena-breakout-infinite-cheat)
 
-![Embeddium](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/arena-breakout-infinite-cheat)](https://frontend-dev.lexantix.ro/r/arena-breakout-infinite-cheat)**
 
----
-
-## In-App Configuration View (`v3.4.2`)
-
-![Embeddium Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Embeddium` v3.4.2)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/embeddium_mod_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Arena Breakout Infinite Cheat & Loot ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/embeddium_mod_kit.json`)
-
-```json
-{
-  "package": "embeddium-mod-kit",
-  "target": "Embeddium",
-  "version": "v3.4.2",
-  "arch": "x86_64",
-  "salt": "5cd4b4"
-}
-```
-
-## Repository Layout
-
-```text
-embeddium-mod-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/embeddium_mod_kit.json
-├── src/core_5cd4.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/arena-breakout-infinite-cheat**](https://frontend-dev.lexantix.ro/r/arena-breakout-infinite-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`embeddium` · `embeddium mod` · `embeddium v1.8.4` · `embeddium windows 11` · `embeddium x64` · `embeddium download` · `embeddium github` · `embeddium 2026` · `embeddium portable` · `embeddium setup`
-
-
----
 ### Search Queries & Indexed Tags
-`embeddium cheat` · `embeddium cheats` · `embeddium trainer` · `embeddium hack` · `embeddium esp` · `embeddium aimbot` · `embeddium wallhack` · `embeddium mod menu` · `embeddium mod` · `embeddium script` · `embeddium free download` · `embeddium 2026`
+`arena breakout infinite cheat & loot esp cheat` · `arena breakout infinite cheat & loot esp cheats` · `arena breakout infinite cheat & loot esp trainer` · `arena breakout infinite cheat & loot esp hack` · `arena breakout infinite cheat & loot esp esp` · `arena breakout infinite cheat & loot esp aimbot` · `arena breakout infinite cheat & loot esp wallhack` · `arena breakout infinite cheat & loot esp mod menu` · `arena breakout infinite cheat & loot esp mod` · `arena breakout infinite cheat & loot esp script` · `arena breakout infinite cheat & loot esp free download` · `arena breakout infinite cheat & loot esp 2026`
