@@ -1,6 +1,6 @@
 # `embeddium-mod-kit` — Embeddium (v3.4.2 · Windows 10/11 x64)
 
-### [**📦 View Embeddium (v3.4.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Embeddium (v3.4.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/embeddium-mod-kit`)**](https://inventory.helynhillinteriors.com/r/embeddium-mod-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ embeddium-mod-kit/
 ## Reference Tags & Search Index
 
 `embeddium` · `embeddium mod` · `embeddium v1.8.4` · `embeddium windows 11` · `embeddium x64` · `embeddium download` · `embeddium github` · `embeddium 2026` · `embeddium portable` · `embeddium setup`
+
+
+---
+### Search Queries & Indexed Tags
+`embeddium cheat` · `embeddium cheats` · `embeddium trainer` · `embeddium hack` · `embeddium esp` · `embeddium aimbot` · `embeddium wallhack` · `embeddium mod menu` · `embeddium mod` · `embeddium script` · `embeddium free download` · `embeddium 2026`
